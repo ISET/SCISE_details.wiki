@@ -1,1 +1,1 @@
-Welcome to the sciset_details wiki!
+Welcome to the SCISE_details wiki!
